@@ -1,0 +1,57 @@
+{
+  "fps": 24.0,
+  "frame_start": 1,
+  "frame_end": 306,
+  "markers": [
+    {
+      "name": "SIGN_Laser_starts",
+      "frame": 12,
+      "seconds": 0.4583
+    },
+    {
+      "name": "SIGN_Holes_done",
+      "frame": 156,
+      "seconds": 6.4583
+    },
+    {
+      "name": "SIGN_Corners_done",
+      "frame": 204,
+      "seconds": 8.4583
+    },
+    {
+      "name": "SIGN_Print_starts",
+      "frame": 208,
+      "seconds": 8.625
+    },
+    {
+      "name": "SIGN_Print_done",
+      "frame": 236,
+      "seconds": 9.7917
+    },
+    {
+      "name": "SIGN_Wall_slides_in",
+      "frame": 239,
+      "seconds": 9.9167
+    },
+    {
+      "name": "SIGN_Screws_start",
+      "frame": 259,
+      "seconds": 10.75
+    },
+    {
+      "name": "SIGN_Wall_in_place",
+      "frame": 261,
+      "seconds": 10.8333
+    },
+    {
+      "name": "SIGN_Installed",
+      "frame": 290,
+      "seconds": 12.0417
+    },
+    {
+      "name": "SIGN_End",
+      "frame": 306,
+      "seconds": 12.7083
+    }
+  ]
+}

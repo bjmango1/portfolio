@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brandon Mangano · Signs &amp; Multi-Media Dept. Manager</title>
+<meta name="description" content="Portfolio of Brandon Mangano, a multidisciplinary designer in Western North Carolina: signs, commercial print, 3D fabrication and analog media.">
+<meta name="theme-color" content="#121214">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<!-- The 3D canvas sits behind everything; see-through areas are windows onto it. -->
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<nav class="nav" aria-label="Main">
+  <a class="nav-brand" href="#top" data-player="name"></a>
+  <!-- Skill points and the four skill bars, which fill up as you scroll through them -->
+  <div class="hud" id="hud">
+    <span class="hud-lv">Skills <b id="hudLv">0/4</b></span>
+    <div class="hud-skills" id="hudSkills"></div>
+  </div>
+  <a class="nav-cta" href="#contact">Hire me</a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<header class="hero" id="top">
+  <div class="hero-bar" aria-hidden="true">
+    <span>Character select</span>
+    <span class="hero-bar-p1"><i></i>On shift</span>
+  </div>
+  <div class="hero-grid">
+    <!-- Character sheet -->
+    <section class="sheet crop" aria-label="About me">
+      <div class="sheet-top">
+        <span class="sheet-player"><i class="reg" aria-hidden="true"></i>Player 1</span>
+        <span class="sheet-lv">Skills <b id="sheetLv">0/4</b></span>
+      </div>
+      <div class="sheet-in">
+        <h1 class="sheet-name" data-player="name"></h1>
+        <div class="sheet-id">
+          <p class="sheet-class"><span>Lvl. <i data-player="level"></i></span><b data-player="className"></b></p>
+          <div class="barcode" aria-hidden="true"></div>
+        </div>
+        <ul class="stats" id="stats"></ul>
+        <p class="sheet-bio" data-player="bio"></p>
+        <div class="sheet-actions">
+          <a class="btn btn-start" href="#signs">Press start <span class="blink">↓</span></a>
+          <a class="btn btn-ghost" href="#contact">Hire me</a>
+        </div>
+      </div>
+    </section>
+    <div class="avatar-slot" aria-hidden="true"><span class="avatar-note" id="avatarNote"></span></div>
+  </div>
+</header>
+
+<main id="sections"></main>
+
+<footer class="contact" id="contact">
+  <div class="colorbar" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="contact-head">
+    <div class="contact-text">
+    <p class="eyebrow"><i class="reg" aria-hidden="true"></i>Open for work</p>
+    <h2>Let's make <span class="accent">something.</span></h2>
+    <p class="contact-lede">Business cards and roadside signs, van lettering and storefront windows, menus and student projects, engraved hardware and modeled replacement parts, CDs for local bands, tape transfers, video edits and restored family photos. I make them for local businesses and Appalachian State University, and I'd like to make them for you.</p>
+    </div>
+    <div class="wall-box"><ul class="wall" id="wall" aria-label="More jobs"></ul></div>
+    </div>
+    <div class="contact-grid">
+      <a class="contact-item" id="contactEmail" href="#"><span>Email</span><b data-player="email"></b></a>
+      <div class="contact-item"><span>Based in</span><b data-player="location"></b></div>
+      <div id="contactLinks" class="contact-links"></div>
+    </div>
+    <div class="footer-row">
+      <span>© <span id="year"></span> <span data-player="name"></span></span>
+      <a class="link-btn" href="#top">Continue? Play again ↑</a>
+      <button class="link-btn" id="liteToggle" type="button">Low graphics: off</button>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

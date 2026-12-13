@@ -1,0 +1,37 @@
+{
+  "fps": 24.0,
+  "frame_start": 1,
+  "frame_end": 187,
+  "markers": [
+    {
+      "name": "ANALOG_Reel_spins",
+      "frame": 3,
+      "seconds": 0.0833
+    },
+    {
+      "name": "ANALOG_Tape_feeds",
+      "frame": 14,
+      "seconds": 0.5417
+    },
+    {
+      "name": "ANALOG_Enters_screen",
+      "frame": 46,
+      "seconds": 1.875
+    },
+    {
+      "name": "ANALOG_Feed_done",
+      "frame": 109,
+      "seconds": 4.5
+    },
+    {
+      "name": "ANALOG_Waveform_done",
+      "frame": 147,
+      "seconds": 6.0833
+    },
+    {
+      "name": "ANALOG_End",
+      "frame": 187,
+      "seconds": 7.75
+    }
+  ]
+}

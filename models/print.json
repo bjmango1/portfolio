@@ -1,0 +1,67 @@
+{
+  "fps": 24.0,
+  "frame_start": 1,
+  "frame_end": 276,
+  "markers": [
+    {
+      "name": "PRINT_Design_in",
+      "frame": 6,
+      "seconds": 0.2083
+    },
+    {
+      "name": "PRINT_Design_done",
+      "frame": 78,
+      "seconds": 3.2083
+    },
+    {
+      "name": "PRINT_Page_slides_out",
+      "frame": 88,
+      "seconds": 3.625
+    },
+    {
+      "name": "PRINT_Page_flat",
+      "frame": 126,
+      "seconds": 5.2083
+    },
+    {
+      "name": "PRINT_Trim_start",
+      "frame": 132,
+      "seconds": 5.4583
+    },
+    {
+      "name": "PRINT_Trim_done",
+      "frame": 188,
+      "seconds": 7.7917
+    },
+    {
+      "name": "PRINT_To_stack",
+      "frame": 192,
+      "seconds": 7.9583
+    },
+    {
+      "name": "PRINT_Stacked",
+      "frame": 212,
+      "seconds": 8.7917
+    },
+    {
+      "name": "PRINT_Wrap_start",
+      "frame": 218,
+      "seconds": 9.0417
+    },
+    {
+      "name": "PRINT_Shrink",
+      "frame": 230,
+      "seconds": 9.5417
+    },
+    {
+      "name": "PRINT_Wrapped",
+      "frame": 258,
+      "seconds": 10.7083
+    },
+    {
+      "name": "PRINT_End",
+      "frame": 276,
+      "seconds": 11.4583
+    }
+  ]
+}

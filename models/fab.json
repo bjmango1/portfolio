@@ -1,0 +1,47 @@
+{
+  "fps": 24.0,
+  "frame_start": 1,
+  "frame_end": 212,
+  "markers": [
+    {
+      "name": "FAB_Schematic_start",
+      "frame": 6,
+      "seconds": 0.2083
+    },
+    {
+      "name": "FAB_Dimensions",
+      "frame": 50,
+      "seconds": 2.0417
+    },
+    {
+      "name": "FAB_To_3D",
+      "frame": 98,
+      "seconds": 4.0417
+    },
+    {
+      "name": "FAB_Extrude",
+      "frame": 112,
+      "seconds": 4.625
+    },
+    {
+      "name": "FAB_Wireframe_done",
+      "frame": 135,
+      "seconds": 5.5833
+    },
+    {
+      "name": "FAB_Wipe_start",
+      "frame": 141,
+      "seconds": 5.8333
+    },
+    {
+      "name": "FAB_Wipe_done",
+      "frame": 176,
+      "seconds": 7.2917
+    },
+    {
+      "name": "FAB_End",
+      "frame": 212,
+      "seconds": 8.7917
+    }
+  ]
+}
