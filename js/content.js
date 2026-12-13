@@ -231,7 +231,6 @@ export const SKILLS = [
           'images/print-rugg-cd-front.jpg',
           'images/print-rugg-cd-back.jpg',
           'images/print-rugg-cd-jacket.jpg',
-          'images/print-rugg-blue-stickers.jpg',
           'images/print-rugg-tinnitus-stack.jpg',
           'images/print-rugg-metal-stickers.jpg',
           'images/print-rugg-tinnitus-fan.jpg',
