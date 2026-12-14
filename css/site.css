@@ -335,6 +335,8 @@ a.stat-link:hover .stat-flag { color: var(--fg); }
 .card-media .flair.on { opacity: 1; }
 .card-media .flair-design { background: var(--hot); color: var(--key); }
 .card-media .flair-vector { background: rgba(18,18,20,.86); color: var(--cyan); border: 1px solid var(--cyan); }
+.card-media .flair-before { background: rgba(18,18,20,.86); color: #CFCFCF; border: 1px solid #6A6A70; }
+.card-media .flair-after { background: var(--cyan); color: #121214; }
 @media (hover: hover) {
   .card:hover .card-media.has-alt .flair:not(.flair-alt) { opacity: 0; }
   .card:hover .card-media .flair-alt { opacity: 1; }

@@ -9,7 +9,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Credit flairs on card photos (content.js: badge / hoverBadge / { src, badge } slides).
-const FLAIRS = { design: '★ My design', vector: '◇ Vector rework' };
+const FLAIRS = { design: '★ My design', vector: '◇ Vector rework', before: 'Before', after: '✓ After' };
 const slideOf = (s) => (typeof s === 'string' ? { src: s } : s);
 const flair = (b, k) => (FLAIRS[b]
   ? `<span class="flair flair-${b}${k === 0 ? ' on' : ''}${k === 'alt' ? ' flair-alt' : ''}" data-k="${k}">${FLAIRS[b]}</span>` : '');
