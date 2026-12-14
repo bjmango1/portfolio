@@ -239,8 +239,8 @@ export const SKILLS = [
           'images/print-tanner-hide-labels.jpg',
         ] },
       { title: 'Business cards', meta: 'Local businesses · 2024–2026',
-        text: 'Business cards for local businesses and a campaign card for a town alderman race, every one designed by me. Each starts from whatever the client has, sometimes a finished logo and sometimes nothing, and ends as a card that reads at arm\'s length. I also designed the Evergreen Soft Wash and Appalachian Roofing logos, and the trout artwork on the Linville Falls Fly Fishing card.',
-        tags: ['Business cards', 'Layout', 'Logo design', 'Print'], fit: 'whole', badge: 'design',
+        text: 'Business cards for local businesses and a campaign card for a town alderman race. I designed every card here, and every logo and wordmark on them too, down to the trout on the Linville Falls card. The one exception is Fresh Powder: the client brought their logo and asked for a card that looked like brushed aluminum, printed on paper, so I built that metal finish around it.',
+        tags: ['Business cards', 'Logo design', 'Wordmarks', 'Layout'], fit: 'whole', badge: 'design',
         slides: [
           'images/print-bc-linville.jpg',
           'images/print-bc-evergreen.jpg',
