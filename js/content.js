@@ -232,8 +232,11 @@ export const SKILLS = [
         text: 'A leatherworks shop\'s whole look, start to finish. I designed the logo, a shield with a script "H" between TANNER and HIDE, then laid out everything that carries it: a business card on a leather texture with a QR back, a complimentary hide balm card with care directions, and round hide balm labels in three sizes.',
         tags: ['Logo design', 'Brand identity', 'Business cards', 'Labels'], fit: 'whole', badge: 'design',
         slides: [
-          'images/print-tanner-hide-suite.jpg',
+          'images/print-tanner-hide-card-front.jpg',
           'images/print-tanner-hide-card-back.jpg',
+          'images/print-tanner-hide-balm-card.jpg',
+          'images/print-tanner-hide-label-l.jpg',
+          'images/print-tanner-hide-labels.jpg',
         ] },
       { title: 'Business cards', meta: 'Local businesses · 2024–2026',
         text: 'Business cards for local businesses and a campaign card for a town alderman race, every one designed by me. Each starts from whatever the client has, sometimes a finished logo and sometimes nothing, and ends as a card that reads at arm\'s length. I designed the Evergreen Soft Wash logo along with its card.',
@@ -348,9 +351,9 @@ export const SKILLS = [
     ],
     glow: { base: 0.25, boosts: [] },
     projects: [
-      { title: 'Photo restoration', meta: 'Customer photos · 2026',
-        text: 'Customers bring in old prints that are torn, cracked, stained or faded. I scan them at high resolution, rebuild what\'s missing, clean out the damage and bring the color back, then deliver a print-ready file. The cast photo was missing a corner and had a crack running through it; the portrait had spots, stains and a heavy color cast.',
-        tags: ['Restoration', 'Retouching', 'Scanning', 'Color correction'], fit: 'whole',
+      { title: 'Photo restoration', meta: 'Hurricane Helene · 2026',
+        text: 'Hurricane Helene left a lot of local families with water-damaged photos, and many came to us. Most had been pulled out of their frames, and peeling them off the glass tore the ink away. With these two I left the photo stuck to the glass to keep as much of the image intact as I could, and scanned it through the glass. You can see the broken pane across the group photo. Then I rebuilt the missing corner, cleaned out the water spots and stains, and brought the color back.',
+        tags: ['Restoration', 'Water damage', 'Retouching', 'Color correction'], fit: 'whole',
         slides: [
           { src: 'images/analog-restore-cast-before.jpg', badge: 'before' },
           { src: 'images/analog-restore-cast-after.jpg', badge: 'after' },
