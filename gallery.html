@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full gallery · Brandon Mangano</title>
+<meta name="description" content="Every job in Brandon Mangano's portfolio, grouped by project: signs, print and design, 3D fabrication and analog media.">
+<meta name="theme-color" content="#121214">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="gallery-page">
+
+<nav class="nav" aria-label="Main">
+  <a class="nav-brand" href="index.html" data-player="name"></a>
+  <a class="nav-cta" href="index.html">← Portfolio</a>
+</nav>
+
+<main class="gallery-main">
+  <header class="gallery-head wrap">
+    <p class="eyebrow"><i class="reg" aria-hidden="true"></i>Full gallery</p>
+    <h1>All the <span class="accent">work.</span></h1>
+    <p class="gallery-lede">Every job on the site, grouped by project. Tap any photo to see it full size.</p>
+    <div class="gallery-filters" id="filters" role="group" aria-label="Show work from"></div>
+  </header>
+  <div id="gallery" class="wrap"></div>
+</main>
+
+<footer class="gallery-foot wrap">
+  <span>© <span id="year"></span> <span data-player="name"></span></span>
+  <a class="link-btn" href="index.html">← Back to the portfolio</a>
+</footer>
+
+<script type="module" src="js/gallery.js"></script>
+</body>
+</html>

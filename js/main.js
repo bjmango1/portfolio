@@ -74,6 +74,12 @@ viewer.addEventListener('touchend', (e) => {
   if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { e.preventDefault(); showPhoto(viewIdx + (dx < 0 ? 1 : -1)); }
 });
 WALL_LIST.forEach((w, i) => {
+  // The last tile is the doorway to the full gallery page (its photo is still in the gallery and the viewer).
+  if (i === WALL_LIST.length - 1) {
+    wall.append(el('li', 'wall-tile wall-more ' + (w.tall ? 'tall' : 'wide'),
+      `<a href="gallery.html"><img src="${esc(w.src)}" alt="" loading="lazy"><span>Full gallery&nbsp;<b>→</b></span></a>`));
+    return;
+  }
   const li = el('li', 'wall-tile ' + (w.tall ? 'tall' : 'wide'), `<button type="button"><img src="${esc(w.src)}" alt="${esc(w.caption)}" loading="lazy">${w.before ? '<span class="wall-ba">Before / After</span>' : w.more ? `<span class="wall-ba">${w.more.length + 1} photos</span>` : ''}</button>`);
   li.querySelector('button').addEventListener('click', () => {
     showPhoto(i);

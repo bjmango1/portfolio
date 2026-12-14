@@ -8,7 +8,7 @@ export const PLAYER = {
   name: 'Brandon Mangano',
   className: 'Signs & Multi-Media Dept. Manager',
   level: 26,             // shown as "Lvl. 26" in the orange tag before your title (your age)
-  bio: 'I run the signs and multi-media department at a print shop in Boone, North Carolina, taking jobs from first sketch through proofs to production and install. I\'ve designed in Adobe since 2016, was certified in 2019, and have designed and built signs since 2022. If it can be printed, cut, built or saved, it ends up on my desk.',
+  bio: 'I run the signs and multi-media department at a print shop in Boone, North Carolina, taking jobs from first sketch through proofs to production and install. I\'ve designed in Adobe since 2016 (Adobe certified since 2019) and have designed and built signs since 2022. If it can be printed, cut, built or saved, it ends up on my desk.',
   email: '',             // left empty for now: the Email box is hidden until you put an address back here
   location: 'Western North Carolina',
   // Extra links for the contact section. Leave the list empty if you have none yet.
@@ -44,8 +44,10 @@ export const STATS = [
 // note: a line about my part in the job, shown under the caption in the viewer.
 // before: the old version, shown with a Before / After switch.
 // more: [{ label, src }] extra shots of the same job, with switch buttons (label names the main shot).
+// type: which section it belongs to on the full gallery page (signs, print, fab, analog; signs if left out).
+// The LAST photo here becomes the "Full gallery →" tile.
 export const WALL = [
-  { src: 'images/wall-roland-stickers.jpg',     caption: 'Sticker run on the Roland', tall: true,
+  { src: 'images/wall-roland-stickers.jpg',     caption: 'Sticker run on the Roland', tall: true, type: 'print',
     note: 'Printed and cut on the Roland. The client asked for a parody logo.' },
   { src: 'images/wall-dewey-wright-sign.jpg',   caption: 'Dewey Wright roadside sign', before: 'images/wall-dewey-wright-before.jpg',
     note: 'Full design and layout. Swapped the rotted wood panels for aluminum.' },
@@ -55,7 +57,8 @@ export const WALL = [
     note: 'Cut in 3M reflective vinyl so they read at night.' },
   { src: 'images/wall-nissan-windows.jpg',      caption: 'Nissan dealership window graphics',
     note: 'Install.' },
-  { src: 'images/wall-skin-care-window.jpg',    caption: 'The Skin Studio storefront',
+  { src: 'images/wall-skin-care-window.jpg',    caption: 'The Skin Studio storefront', label: 'Windows',
+    more: [{ label: 'Door', src: 'images/wall-skin-studio-door.jpg' }],
     note: 'Full layout for the windows and door, with custom iconography.' },
 
   { src: 'images/wall-new-castle-carpentry.jpg', caption: 'New Castle Carpentry truck topper',
@@ -64,7 +67,8 @@ export const WALL = [
     note: 'Custom cornhole boards.' },
   { src: 'images/wall-construction-sign.jpg',   caption: 'Carolina Construction storefront sign',
     note: 'Sandblasted sign foam. I did the layout; the blasting was done by someone else.' },
-  { src: 'images/wall-3d-aisle-signs.jpg',      caption: 'Fold-up 3D aisle signs', tall: true,
+  { src: 'images/wall-3d-aisle-signs.jpg',      caption: 'Fold-up 3D aisle signs', tall: true, label: 'Front',
+    more: [{ label: 'Other side', src: 'images/wall-3d-aisle-signs-back.jpg' }],
     note: 'Full design and concept. I scored the coroplast along its flutes so one piece folds into a standing sign, turning what would have been a trash offcut into a product we sell.' },
   { src: 'images/wall-wcea-sign.jpg',          caption: 'Western Carolina Eye Associates fence sign',
     note: 'On .080 aluminum, like every fence sign in this gallery. They all hang at the same soccer field.' },
@@ -74,7 +78,7 @@ export const WALL = [
   { src: 'images/wall-ameriprise-sign.jpg',     caption: 'Ameriprise sign and door', label: 'Sign',
     more: [{ label: 'Glass door', src: 'images/wall-ameriprise-door.jpg' }],
     note: 'Aluminum overlay on the post sign, plus the glass door. I did both installs, including the redo when the branch changed agents.' },
-  { src: 'images/wall-quacky-art-logo.jpg',     caption: 'Quacky Art logo fix', before: 'images/wall-quacky-art-before.jpg',
+  { src: 'images/wall-quacky-art-logo.jpg',     caption: 'Quacky Art logo fix', type: 'print', before: 'images/wall-quacky-art-before.jpg',
     note: 'A free fix for an artist I found on Reddit who needed a cleaner logo. I redrew the Q as a duck head, matched the "art" lettering to the top word, and turned the duck body into a paintbrush.' },
   { src: 'images/wall-landscape-van.jpg',       caption: 'Wren\'s Nest van back glass',
     note: 'Window perf, so the driver can still see out.' },
@@ -84,6 +88,13 @@ export const WALL = [
     note: 'More boat graphics, cut and ready to go on.' },
   { src: 'images/wall-hellbender-banner.jpg',   caption: 'Hellbender Fitness fence sign',
     note: 'On .080 aluminum, same soccer field as Lost Province.' },
+];
+
+// ---------- Extra work for the full gallery page only (gallery.html) ----------
+// Jobs that aren't on a card or the photo wall. type: signs, print, fab or analog.
+// items: photos or .mp4 clips, e.g. ['images/a.jpg', { src: 'video/b.mp4', label: 'Cutting' }]
+export const EXTRA_WORK = [
+  // { type: 'signs', title: 'Laser-cut letters', meta: '2025', text: 'What I did.', items: ['video/laser-cutting.mp4'] },
 ];
 
 // One entry per skill section, in page order.
@@ -144,12 +155,12 @@ export const SKILLS = [
     glow: { base: 0.35, boosts: [{ from: 'Laser_starts', to: 'Corners_done', strength: 1.2 }] },
     projects: [
       { title: 'District Attorney\'s office', meta: 'Watauga County · 2024',
-        text: 'Full-color printed vinyl combined with two-color cut vinyl. I traced the center NC state seal as vector art for the printed portion, then matched the fonts and built clean vector paths for the cut vinyl.',
+        text: 'Printed vinyl combined with two-color cut vinyl. I traced the NC state seal as vector art for the print, then matched the fonts and built clean cut paths for the lettering.',
         tags: ['Printed vinyl', 'Cut vinyl', 'Vector redraw', 'Font matching'],
         image: 'images/signs-district-attorney-door.jpg', hover: 'images/signs-district-attorney-seal.jpg', hoverLabel: 'Seal close-up',
         badge: 'vector', hoverBadge: 'vector' },
       { title: 'App State communications wall', meta: 'Appalachian State · 2026',
-        text: 'Wall vinyl for the Enrollment Communications & CRM Solutions office at Appalachian State. I did the layout and matched the university\'s fonts, printed the vinyl with the "A" logo color-matched to App State\'s brand colors, and installed it.',
+        text: 'Wall vinyl for App State\'s Enrollment Communications & CRM Solutions office. I did the layout, matched the university\'s fonts, color-matched the "A" logo to App State\'s brand colors, then printed and installed it.',
         tags: ['Wall vinyl', 'Layout', 'Font matching', 'Color matching', 'Install'],
         image: 'images/signs-app-state-wall.jpg', hover: 'images/signs-app-state-wall-closeup.jpg', hoverLabel: 'Close-up' },
       { title: 'Foothills Refrigeration', meta: 'Fleet lettering · 2026',
@@ -158,7 +169,7 @@ export const SKILLS = [
         image: 'images/signs-foothills-truck.jpg', hover: 'images/signs-foothills-van-closeup.jpg', hoverLabel: 'Close-up',
         badge: 'vector', hoverBadge: 'vector' },
       { title: 'Chick-fil-A catering van', meta: 'Vehicle repair · 2025',
-        text: 'A damaged panel on a branded catering van. I matched the replacement vinyl to the existing graphics and installed it so the repair disappears into the rest of the wrap. See the before.',
+        text: 'A damaged panel on a branded catering van. I matched new vinyl to the existing graphics and installed it so the repair disappears into the wrap. See the before.',
         tags: ['Color match', 'Vehicle'],
         image: 'images/signs-chick-fil-a-after.jpg', hover: 'images/signs-chick-fil-a-before.jpg', hoverLabel: 'Before' },
       { title: 'Lost Province field sign', meta: 'Boone soccer fields · 2026',
@@ -202,14 +213,14 @@ export const SKILLS = [
     glow: { base: 0.3, boosts: [{ from: 'Wrap_start', to: 'Wrapped', strength: 1.0 }] },
     projects: [
       { title: 'Bloody Mary Mix label', meta: 'Storie Street Grille · 2025',
-        text: 'A full redesign built around the client\'s rebrand. Their circle logo was the only reference they gave me. The "SSG" in it read like Bookmania glyphs to me, so I made Bookmania the label\'s typeface, then reworked every graphic and built a new nutrition label. The labels were printed on a roll to the bottling company\'s specs.',
+        text: 'A full redesign around the client\'s rebrand, with their circle logo as my only reference. The "SSG" in it read like Bookmania glyphs, so I set the label in Bookmania, reworked every graphic and built a new nutrition label. Printed on a roll to the bottler\'s specs.',
         tags: ['Label design', 'Rebrand', 'Roll labels'],
         fit: 'whole',
         slides: ['images/print-bloody-mary-front.jpg', 'images/print-bloody-mary-nutrition.jpg', 'images/print-bloody-mary-back.jpg'],
         hoverVideo: 'video/print-bloody-mary-bottle.mp4', hoverTall: true, hoverLabel: 'Turn the bottle',
         badge: 'design', hoverBadge: 'design' },
       { title: 'Within Sight of Neiman\'s', meta: 'Book cover · 2026',
-        text: 'The client described it to me out loud: "A woman in a dark graveyard with a Neiman Marcus storefront in the background, a Cessna plane overhead and a gun with a laser." I built it in Photoshop as a composite of stock images, drew the laser by hand with shapes, shading and texture, and laid out the full cover, front to back. Bindery was done by another department.',
+        text: 'The client\'s brief, out loud: "A woman in a dark graveyard with a Neiman Marcus storefront in the background, a Cessna plane overhead and a gun with a laser." I composited it in Photoshop from stock images, drew the laser by hand with shapes, shading and texture, and laid out the full cover, front to back. The back credits the shop; the design is mine.',
         tags: ['Cover design', 'Photoshop compositing', 'Layout'], fit: 'whole', badge: 'design',
         slides: [
           'images/print-neimans-book-front.jpg',
@@ -217,7 +228,7 @@ export const SKILLS = [
           'images/print-neimans-book-back.jpg',
         ] },
       { title: 'Die-cut stickers', meta: '2024–2026',
-        text: 'Clients usually hand me a logo, and it\'s rarely print-ready. I build vector cut lines around their bitmaps, or rebuild rough logos as clean vector art, so they can be printed and contour-cut in one pass on our Roland VG3-540. The Uh Erik "Flavor Meets Desire" sticker was a full design: I drew a custom font based on the lettering of Ingles grocery stores, then took royalty-free black-and-white fruit vectors, colored them and arranged them around it. I also designed the Ross Auto Repair wrench and the WNC "Standing Tall" sticker. Motorcycle Medic came to me already designed; I reused its artwork to build their Burnouts & BBQ event sticker.',
+        text: 'Client logos are rarely print-ready, so I build cut lines around their bitmaps or rebuild them as clean vectors, ready to print and contour-cut on our Roland VG3-540. Uh Erik was all mine: a custom font based on Ingles grocery store lettering, with royalty-free black-and-white fruit vectors I colored and arranged. I also designed the Ross Auto wrench and WNC "Standing Tall." Motorcycle Medic came designed; I reused its art for their Burnouts & BBQ sticker.',
         tags: ['Vector conversion', 'Custom die-cut', 'Sticker design', 'Roland VG3-540'], fit: 'whole',
         slides: [
           { src: 'images/print-stickers-uh-erik.jpg', badge: 'design' },
@@ -229,7 +240,7 @@ export const SKILLS = [
           { src: 'images/print-stickers-highshine.jpg', badge: 'vector' },
         ] },
       { title: 'Tanner Hide Leatherworks', meta: 'Brand suite · Vilas, NC',
-        text: 'A leatherworks shop\'s whole look, start to finish. I designed the logo, a shield with a script "H" between TANNER and HIDE, then laid out everything that carries it: a business card on a leather texture with a QR back, a complimentary hide balm card with care directions, and round hide balm labels in three sizes.',
+        text: 'A leatherworks shop\'s whole look. I designed the logo, a hide shape with a script "H" between TANNER and HIDE, then everything that carries it: a leather-texture business card with a QR back, a hide balm care card, and round balm labels in three sizes.',
         tags: ['Logo design', 'Brand identity', 'Business cards', 'Labels'], fit: 'whole', badge: 'design',
         slides: [
           'images/print-tanner-hide-card-front.jpg',
@@ -239,12 +250,11 @@ export const SKILLS = [
           'images/print-tanner-hide-labels.jpg',
         ] },
       { title: 'Business cards', meta: 'Local businesses · 2024–2026',
-        text: 'Business cards for local businesses and a campaign card for a town alderman race. I designed every logo and wordmark on these cards, down to the trout on the Linville Falls card, with two exceptions. Fresh Powder brought their logo and asked for a card that looked like brushed aluminum, printed on paper, so I built that metal finish around it. J & A Painting came already designed but only as a poor-quality file, so I matched the fonts and rebuilt the logo from simple vector shapes and a royalty-free stock vector of a painter, along with the metal-look gradient.',
+        text: 'Business cards for local businesses and an alderman campaign. Every logo and wordmark here is mine, down to the Linville Falls trout; that card\'s background is a lake photo I posterized and ran through Illustrator\'s Image Trace. Two exceptions: Fresh Powder brought their logo and wanted brushed aluminum on paper, so I built that finish around it, and J & A Painting came designed but as a poor-quality file, so I matched the fonts and rebuilt the logo from vector shapes, a royalty-free painter vector and a metal-look gradient.',
         tags: ['Business cards', 'Logo design', 'Wordmarks', 'Vector rebuild', 'Layout'], fit: 'whole', badge: 'design',
         slides: [
           'images/print-bc-linville.jpg',
           'images/print-bc-evergreen.jpg',
-          'images/print-bc-bobbys.jpg',
           'images/print-bc-alterations.jpg',
           'images/print-bc-fresh-powder.jpg',
           'images/print-bc-appalachian-roofing.jpg',
@@ -274,7 +284,7 @@ export const SKILLS = [
     short: '3D Fab',
     accent: '#FF4F00',          // safety orange
     blurb: 'A growing part of my work. I take on 3D and dimensional jobs as they come in, from modeled replacement parts to engraved hardware.',
-    tools: ['CAD & modeling', '3D printing', 'Prototyping', 'Dimensional letters'],
+    tools: ['3D modeling', '3D printing', 'Prototyping', 'Engraving'],
     model: 'models/fab.glb',
     markers: 'models/fab.json',
     prefix: 'FAB_',
@@ -300,7 +310,7 @@ export const SKILLS = [
     glow: { base: 0.1, boosts: [{ from: 'Wipe_start', to: 'Wipe_done', strength: 0.3 }] },
     projects: [
       { title: 'Cabinet trim replica', meta: 'Handmade cabinet · 2025',
-        text: 'A piece of carved trim on a handmade cabinet was damaged, and the craftsman who built it has since lost the fine motor skills to carve a new one. Working from his drawings, I modeled the profile in 3D, printed a test section to check it against the original, then printed the full-length replacement.',
+        text: 'Carved trim on a handmade cabinet was damaged, and the craftsman who built it can no longer carve a new piece. Working from his drawings, I modeled the profile in 3D, printed a test section to check against the original, then printed the full-length replacement.',
         tags: ['3D modeling', '3D printing', 'Restoration'], fit: 'whole',
         slides: [
           'images/fab-cabinet-trim-original.jpg',
@@ -311,13 +321,13 @@ export const SKILLS = [
         ],
         hoverVideo: 'video/fab-cabinet-trim-printing.mp4', hoverLabel: 'On the printer' },
       { title: 'RUGG cabinet badge', meta: 'My band · 2023',
-        text: 'An engraved badge for our speaker cabinet. I set the RUGG logo up as an engraving file, cut it into two-tone engraving stock on the shop\'s rotary engraver so the logo shows through the brushed silver, and mounted the finished plate on the cab.',
+        text: 'An engraved badge for our speaker cab. I set the RUGG logo up as an engraving file and cut through the black top layer of two-tone stock to the brushed aluminum underneath, leaving the logo black on silver and the RUGG lettering silver on black. Then I mounted the plate on the cab.',
         tags: ['Engraving', 'Logo', 'Hardware'], fit: 'whole', badge: 'design',
         slides: [
+          'images/fab-rugg-badge-mounted.jpg',
           'images/fab-rugg-badge-design.jpg',
           'images/fab-rugg-badge-engraving.jpg',
           'images/fab-rugg-badge-finished.jpg',
-          'images/fab-rugg-badge-mounted.jpg',
         ],
         hoverVideo: 'video/fab-rugg-badge-engraving.mp4', hoverLabel: 'On the engraver', hoverBadge: 'design' },
       // hidden for now: { title: 'Equipment mount',  meta: '[Client or employer] · [Year]', text: 'PLACEHOLDER — describe the project here.', tags: ['Functional'], image: '' },
@@ -352,7 +362,7 @@ export const SKILLS = [
     glow: { base: 0.25, boosts: [] },
     projects: [
       { title: 'Photo restoration', meta: 'Hurricane Helene · 2026',
-        text: 'Hurricane Helene left a lot of local families with water-damaged photos, and many came to us. Most had been pulled out of their frames, and peeling them off the glass tore the ink away. With these two I left the photo stuck to the glass to keep as much of the image intact as I could, and scanned it through the glass. You can see the broken pane across the group photo. Then I rebuilt the missing corner, cleaned out the water spots and stains, and brought the color back.',
+        text: 'After Hurricane Helene, a lot of local families brought us water-damaged photos. Peeling them out of their frames had torn the ink off many, so I left these two stuck to the glass and scanned them through it; you can see the broken pane across the group photo. Then I rebuilt the missing corner, cleaned out the water spots and stains, and brought the color back.',
         tags: ['Restoration', 'Water damage', 'Retouching', 'Color correction'], fit: 'whole',
         slides: [
           { src: 'images/analog-restore-cast-before.jpg', badge: 'before' },
@@ -361,12 +371,12 @@ export const SKILLS = [
           { src: 'images/analog-restore-portrait-after.jpg', badge: 'after' },
         ] },
       { title: 'Sony reel-to-reel repair', meta: 'Sony TC-730 · 2024',
-        text: 'The deck came to me with a broken capstan, the spinning shaft that pulls tape past the heads at a steady speed, so it couldn\'t play. I opened it up, got the capstan working again and had the deck back to playing tape.',
+        text: 'It came in with a broken capstan, the spinning shaft that pulls tape past the heads, so it couldn\'t play. I opened it up, got the capstan working and had it playing tape again.',
         tags: ['Repair', 'Reel-to-reel'], fit: 'whole',
         slides: ['images/analog-sony-deck-front.jpg', 'images/analog-sony-deck-open.jpg'],
         hoverVideo: 'video/analog-sony-deck-playing.mp4', hoverLabel: 'Playing again' },
-      { title: 'Seismic Sutra CD', meta: 'Album release · 2024',
-        text: 'Disc art and a 3-panel J-card for Seismic Sutra\'s album. I laid out both from the band\'s cover art and set the disc up as a cut file, with bleed past the edge and cut lines for the outer rim and center hole, so it printed and trimmed clean. The J-card went to press six-up on 11×17, front and back, with bleed, crop marks and fold lines.',
+      { title: 'Seismic Sutra CD and J-card', meta: 'Album release · 2024',
+        text: 'Disc art and a 3-panel J-card for Seismic Sutra\'s album, laid out from the band\'s cover art. The disc is a cut file with bleed and cut lines for the rim and center hole; the J-card went to press six-up on 11×17, front and back, with bleed, crop marks and fold lines.',
         tags: ['CD layout', 'Cut file', 'J-card', 'Imposition'], fit: 'whole',
         slides: [
           'images/print-seismic-jcard-front.jpg',
