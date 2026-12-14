@@ -99,7 +99,7 @@ export const EXTRA_WORK = [
   { type: 'signs', title: 'Laser cutting', meta: 'Sanville Elementary', text: 'Cutting printed name tags on the laser.',
     items: ['video/signs-laser-cutting.mp4'] },
   { type: 'signs', title: 'Foothills Refrigeration',
-    items: ['images/gallery/foothills-refrigeration-1.jpg', 'images/gallery/foothills-refrigeration-2.jpg', 'images/gallery/foothills-refrigeration-3.jpg', 'images/gallery/foothills-refrigeration-4.jpg', 'images/gallery/foothills-refrigeration-5.jpg', 'images/gallery/foothills-refrigeration-6.jpg', 'images/gallery/foothills-refrigeration-7.jpg', 'images/gallery/foothills-refrigeration-8.jpg'] },
+    items: ['images/gallery/foothills-refrigeration-1.jpg', 'images/gallery/foothills-refrigeration-2.jpg', 'images/gallery/foothills-refrigeration-3.jpg', 'images/gallery/foothills-refrigeration-4.jpg', 'images/gallery/foothills-refrigeration-5.jpg', 'images/gallery/foothills-refrigeration-6.jpg', 'images/gallery/foothills-refrigeration-7.jpg'] },
   { type: 'signs', title: 'Boone and Avery Rent-All trucks', text: 'Door lettering for both Rent-All locations, from pickups to the tank truck.',
     absorb: ['Boone Rent-All truck door'],
     items: ['images/gallery/boone-and-avery-rent-all-trucks-1.jpg', 'images/gallery/boone-and-avery-rent-all-trucks-2.jpg', 'images/gallery/boone-and-avery-rent-all-trucks-3.jpg', 'images/gallery/boone-and-avery-rent-all-trucks-4.jpg', 'images/gallery/boone-and-avery-rent-all-trucks-5.jpg', 'images/gallery/boone-and-avery-rent-all-trucks-6.jpg', 'images/gallery/boone-and-avery-rent-all-trucks-7.jpg'] },
