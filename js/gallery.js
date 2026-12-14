@@ -23,14 +23,20 @@ function fromWall(w) {
   if (w.before) return [media(w.before, { badge: 'before' }), media(w.src, { badge: 'after' })];
   return [media(w.src, { label: w.more ? w.label : '' }), ...(w.more || []).map((m) => media(m.src, { label: m.label }))];
 }
-const groups = SKILLS.map((s) => ({
-  id: s.id, num: s.num, title: s.title, accent: s.accent,
-  projects: [
+const groups = SKILLS.map((s) => {
+  const projects = [
     ...s.projects.map((p) => ({ title: p.title, meta: p.meta, text: p.text, items: fromCard(p) })),
     ...(WALL || []).filter((w) => (w.type || 'signs') === s.id).map((w) => ({ title: w.caption, text: w.note, items: fromWall(w) })),
-    ...(EXTRA_WORK || []).filter((x) => x.type === s.id).map((x) => ({ title: x.title, meta: x.meta, text: x.text, items: x.items.map((i) => (typeof i === 'string' ? media(i) : media(i.src, i))) })),
-  ].filter((p) => p.items.length),
-}));
+  ];
+  // Extra work: same title as a card or wall job = more photos of that job; otherwise a new job.
+  for (const x of (EXTRA_WORK || []).filter((e) => e.type === s.id)) {
+    const items = x.items.map((i) => (typeof i === 'string' ? media(i) : media(i.src, i)));
+    const same = projects.find((p) => p.title.toLowerCase() === x.title.toLowerCase());
+    if (same) same.items.push(...items);
+    else projects.push({ title: x.title, meta: x.meta, text: x.text, items });
+  }
+  return { id: s.id, num: s.num, title: s.title, accent: s.accent, projects: projects.filter((p) => p.items.length) };
+});
 
 // ---- Render ----
 const root = $('#gallery');
