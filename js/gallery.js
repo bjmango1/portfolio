@@ -35,9 +35,13 @@ const groups = SKILLS.map((s) => {
   for (const x of (EXTRA_WORK || []).filter((e) => e.type === s.id)) {
     const items = x.items.map((i) => (typeof i === 'string' ? media(i) : media(i.src, i)));
     const same = projects.find((p) => p.title.toLowerCase() === x.title.toLowerCase());
-    if (same) { same.items.push(...items); continue; }
     // absorb: titles of card / wall jobs to fold into this one (their photos go first).
-    const taken = projects.filter((p) => (x.absorb || []).includes(p.title));
+    const taken = projects.filter((p) => p !== same && (x.absorb || []).includes(p.title));
+    if (same) { // joins the existing job, along with anything it absorbs
+      same.items.push(...items, ...taken.flatMap((p) => p.items));
+      taken.forEach((p) => projects.splice(projects.indexOf(p), 1));
+      continue;
+    }
     const at = taken.length ? projects.indexOf(taken[0]) : projects.length;
     const job = { title: x.title, meta: x.meta, text: x.text, items: [...taken.flatMap((p) => p.items), ...items] };
     taken.forEach((p) => projects.splice(projects.indexOf(p), 1));
