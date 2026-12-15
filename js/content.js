@@ -271,7 +271,7 @@ export const SKILLS = [
       { title: 'Soccer field signs', meta: 'Boone soccer fields · 2026',
         text: 'Sponsor signs along the fences at the Boone soccer fields. All .080 aluminum with gloss-laminated vinyl, because they get battered by soccer balls all day, except the Creative Printing sign, a .040 test to see if thinner stock could save our clients money.',
         tags: ['Aluminum', 'Laminated vinyl', 'Material testing'],
-        slides: ['images/signs-lost-province-sign.jpg', 'images/signs-soccer-fence-row.jpg', 'images/signs-soccer-creative-printing.jpg', 'images/signs-soccer-apportho.jpg', 'images/signs-soccer-summit-sports.jpg', 'images/signs-soccer-bluebird-lifestore.jpg'] },
+        slides: ['images/signs-lost-province-sign.jpg', 'images/signs-soccer-fence-row.jpg', 'images/signs-soccer-creative-printing.jpg', 'images/signs-soccer-apportho.jpg', 'images/signs-soccer-summit-sports.jpg', 'images/signs-soccer-lifestore.jpg'] },
     ],
   },
   {
