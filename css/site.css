@@ -155,7 +155,7 @@ body::after {
 }
 .toast.on { opacity: 1; transform: translateY(-50%); }
 .toast b { font: 600 10px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; }
-@media (min-width: 761px) { .toast { display: none; } }   /* wide screens get the tag over the bar instead */
+.toast { display: none; }   /* phones: the "learned" toast is switched off; wide screens get the tag over the bar instead */
 
 /* ---------- Hero: shop floor + employee badge ---------- */
 .hero { position: relative; z-index: 1; min-height: 100vh; min-height: 100svh; padding-top: var(--nav-h); display: flex; flex-direction: column; }
