@@ -109,6 +109,9 @@ body::after {
   transition: background .2s;
 }
 .nav-cta:hover { background: var(--fg); }
+.nav-gallery { font: 500 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; text-decoration: none; color: var(--fg);
+  padding: 10px 13px; border: 1px solid var(--line2); white-space: nowrap; flex: none; margin-right: -8px; transition: border-color .2s, color .2s; }
+.nav-gallery:hover { border-color: var(--hot); color: var(--hot); }
 .hud { margin-left: auto; display: flex; align-items: center; gap: 22px; flex: none; }
 .hud-lv { font: 500 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 .hud-lv b { font-weight: 600; color: var(--fg); }
@@ -137,11 +140,12 @@ body::after {
   .hud-bar { width: 20px; height: 3px; }
   .nav { gap: 12px; }
   .nav-cta { padding: 10px 11px; }
+  .nav-gallery { padding: 9px 9px; margin-right: -4px; }
   .hud-lv { display: none; }
   .nav-brand { font-size: 19px; letter-spacing: 0; flex: none; white-space: nowrap; }
 }
 @media (max-width: 360px) { .nav-brand { font-size: 16px; } }
-@media (max-width: 340px) { .hud-skills { display: none; } }
+@media (max-width: 480px) { .hud { display: none; } .nav-gallery { margin-left: auto; } }   /* room for Gallery + Hire me */
 
 /* Phones only: covers the little skill bars in the top bar (placed from main.js) */
 .toast {
@@ -190,9 +194,9 @@ body::after {
 .sheet-tagline { margin: 6px 0 20px; color: var(--muted); }
 
 .stats { list-style: none; margin: 0; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
-.stat-link { display: grid; grid-template-columns: 92px 1fr 34px 92px; align-items: center; gap: 12px; padding: 6px 8px; margin: 0 -8px; text-decoration: none; transition: background .15s; }
+.stat-link { display: grid; grid-template-columns: 104px 1fr 34px 92px; align-items: center; gap: 12px; padding: 6px 8px; margin: 0 -8px; text-decoration: none; transition: background .15s; }
 a.stat-link:hover { background: rgba(237, 234, 227, .06); }
-.stat-label { font: 500 11px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+.stat-label { font: 500 10px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
 .stat-bar { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; }
 .stat-bar i { height: 12px; background: rgba(237, 234, 227, .1); }
 .stat-bar i.on { background: var(--c, var(--fg)); transition: background .25s var(--d); }
@@ -232,7 +236,7 @@ a.stat-link:hover .stat-flag { color: var(--fg); }
   .hero-bar { letter-spacing: .1em; white-space: nowrap; gap: 12px; }
 }
 @media (max-width: 420px) {
-  .stat-link { grid-template-columns: 88px 1fr 30px; }
+  .stat-link { grid-template-columns: 100px 1fr 30px; }
   .stat-flag { display: none; }
 }
 
