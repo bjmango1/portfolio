@@ -141,7 +141,7 @@ export const EXTRA_WORK = [
     items: ['images/gallery/a-team-construction-landscaping--1.jpg', 'images/gallery/a-team-construction-landscaping--2.jpg', 'images/gallery/a-team-construction-landscaping--3.jpg', 'images/gallery/a-team-construction-landscaping--4.jpg', 'images/gallery/a-team-construction-landscaping--5.jpg'] },
   { type: 'signs', title: 'Craftsmen truck lettering', text: 'Two-color cut vinyl on the doors and tailgate, installed.',
     items: ['images/gallery/craftsmen-truck-doors-0.jpg', 'images/gallery/craftsmen-truck-doors-1.jpg', 'images/gallery/craftsmen-truck-doors-2.jpg'] },
-  { type: 'signs', title: 'Vote Eller for Judge', text: 'Cut vinyl for car windows.',
+  { type: 'signs', title: 'Vote Eller for Judge', text: 'Cut vinyl for car windows. Design, layout and install.',
     items: ['images/gallery/vote-eller-for-judge-1.jpg', 'images/gallery/vote-eller-for-judge-2.jpg', 'images/gallery/vote-eller-for-judge-3.jpg'] },
   { type: 'signs', title: 'McDonald\'s window graphics', text: 'Window graphics for the grand opening.',
     items: ['images/gallery/mcdonald-s-window-graphics-1.jpg', 'images/gallery/mcdonald-s-window-graphics-2.jpg', 'images/gallery/mcdonald-s-window-graphics-3.jpg', 'images/gallery/mcdonald-s-window-graphics-4.jpg'] },
