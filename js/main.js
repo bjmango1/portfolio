@@ -197,7 +197,7 @@ const secs = SKILLS.map((cfg) => {
     <div class="work"><div class="wrap">
       <div class="cards">
         ${cfg.projects.map((p, i) => `
-          <article class="card crop${p.wide ? ' wide' : ''}">
+          <article class="card crop${p.wide ? ' wide' : ''}${p.tall ? ' tall' : ''}">
             <div class="card-top"><span>Job <b>#${esc(cfg.num)}${String(i + 1).padStart(2, '0')}</b></span>${p.meta ? `<span class="card-meta">${esc(p.meta)}</span>` : ''}</div>
             <div class="card-media${p.image || p.slides ? (p.fit === 'whole' ? ' whole' : '') + (p.slides ? ' slideshow' : '') + (p.hover || p.hoverVideo ? ' has-alt' : '') : ' empty'}"${p.hover || p.hoverVideo ? ' tabindex="0" role="button" aria-pressed="false"' : ''}>${p.image || p.slides
               ? `${p.slides

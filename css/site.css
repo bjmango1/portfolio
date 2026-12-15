@@ -290,6 +290,9 @@ a.stat-link:hover .stat-flag { color: var(--fg); }
 .card-top b { font-weight: 600; color: var(--fg); }
 .card-media { aspect-ratio: 3 / 2; position: relative; border-bottom: 1px solid var(--line); background: var(--bg2); overflow: hidden; }
 .card:first-child .card-media { aspect-ratio: auto; flex: 1; min-height: 300px; }
+/* tall: true stacks a card down both rows of the right column, beside the big lead card */
+.card.tall { grid-row: span 2; }
+.card.tall .card-media { aspect-ratio: auto; flex: 1; min-height: 680px; }
 /* an even-numbered last card would sit alone in its row: stretch it across, picture beside the text */
 /* exactly two cards: just side by side, big one on the left */
 .card:first-child:nth-last-child(2) { grid-row: auto; }
@@ -367,6 +370,8 @@ a.stat-link:hover .stat-flag { color: var(--fg); }
   .cards { grid-template-columns: 1fr; }
   .card:first-child { grid-row: auto; }
   .card:first-child .card-media { aspect-ratio: 3 / 2; min-height: 0; }
+  .card.tall { grid-row: auto; }
+  .card.tall .card-media { aspect-ratio: 3 / 2; flex: none; min-height: 0; }
   .cards:has(> .card:nth-child(2):last-child) { grid-template-columns: 1fr; }
   .card:nth-child(2n):last-child:not(:first-child):not(:nth-child(2)), .card.wide:not(:first-child) { display: flex; }
   .card:nth-child(2n):last-child:not(:first-child):not(:nth-child(2)) .card-media, .card.wide:not(:first-child) .card-media { border-right: 0; border-bottom: 1px solid var(--line); }
