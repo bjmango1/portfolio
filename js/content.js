@@ -132,7 +132,7 @@ export const EXTRA_WORK = [
   { type: 'signs', title: 'Boone Heating & Air trucks', text: 'Door, tailgate and topper lettering across the fleet.',
     items: ['images/gallery/boone-heating-air-trucks-1.jpg', 'images/gallery/boone-heating-air-trucks-2.jpg', 'images/gallery/boone-heating-air-trucks-3.jpg', 'images/gallery/boone-heating-air-trucks-4.jpg', 'images/gallery/boone-heating-air-trucks-5.jpg', 'images/gallery/boone-heating-air-trucks-6.jpg', 'images/gallery/boone-heating-air-trucks-7.jpg', 'images/gallery/boone-heating-air-trucks-8.jpg', 'images/gallery/boone-heating-air-trucks-9.jpg'] },
   { type: 'signs', title: 'Franklin Electric service truck', text: 'Tailgate lettering.',
-    items: ['images/gallery/franklin-electric-service-truck-6.jpg'] },
+    items: ['images/gallery/franklin-electric-service-truck-1.jpg', 'images/gallery/franklin-electric-service-truck-2.jpg', 'images/gallery/franklin-electric-service-truck-3.jpg', 'images/gallery/franklin-electric-service-truck-4.jpg', 'images/gallery/franklin-electric-service-truck-5.jpg', 'images/gallery/franklin-electric-service-truck-6.jpg'] },
   { type: 'signs', title: 'Pristine Plumbing service truck', text: 'Their logo came as a JPG, and its style wouldn\'t survive a vector trace, so I printed it as die-cut vinyl and set the lettering as vector text in cut vinyl. Layout and install.',
     items: ['images/gallery/pristine-plumbing-service-truck-1.jpg', 'images/gallery/pristine-plumbing-service-truck-2.jpg', 'images/gallery/pristine-plumbing-service-truck-3.jpg'] },
   { type: 'signs', title: 'Western Youth Network van', text: 'The client\'s graphics in two-color cut vinyl, color-matched and installed.',
