@@ -24,10 +24,13 @@ function fromWall(w) {
   return [media(w.src, { label: w.more ? w.label : '' }), ...(w.more || []).map((m) => media(m.src, { label: m.label }))];
 }
 const groups = SKILLS.map((s) => {
-  const projects = [
-    ...s.projects.map((p) => ({ title: p.title, meta: p.meta, text: p.text, items: fromCard(p) })),
-    ...(WALL || []).filter((w) => (w.type || 'signs') === s.id).map((w) => ({ title: w.caption, text: w.note, items: fromWall(w) })),
-  ];
+  const projects = s.projects.map((p) => ({ title: p.title, meta: p.meta, text: p.text, items: fromCard(p) }));
+  // A wall photo with the same title as a card joins that card's job instead of making a second one.
+  for (const w of (WALL || []).filter((w) => (w.type || 'signs') === s.id)) {
+    const same = projects.find((p) => p.title.toLowerCase() === w.caption.toLowerCase());
+    if (same) same.items.push(...fromWall(w));
+    else projects.push({ title: w.caption, text: w.note, items: fromWall(w) });
+  }
   // Extra work: same title as a card or wall job = more photos of that job; otherwise a new job.
   for (const x of (EXTRA_WORK || []).filter((e) => e.type === s.id)) {
     const items = x.items.map((i) => (typeof i === 'string' ? media(i) : media(i.src, i)));
